@@ -80,6 +80,25 @@ class Car:
 car1 = Car("HondaCity", 250)  
 car1.run()   
 
+print("*************************************************")
+
+# The __str__() Method
+# The __str__() method is used to define a custom string representation of an object. It controls what is displayed when we print the object. 
+
+class car:
+    def __init__(self ,carname , kmsdriven):
+        self.carname = carname 
+        self.kmsdriven = kmsdriven
+
+# _str_ method
+    def __str__(self):
+        return f"{self.carname} is  {self.kmsdriven} kilometeres driven"
+
+car1 = car("hundai",5000)
+car2 = car("swift dzire", 15000)
+
+print(car1)
+print(car2)
 
 
 
