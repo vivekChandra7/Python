@@ -74,5 +74,3 @@ print(object.multiplication(10,20))
 print(object.divide(10,20))
 
 
-
-
