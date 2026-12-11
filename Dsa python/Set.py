@@ -1,6 +1,11 @@
 # What is a Set in Python?
 # A set is an unordered and unindexed collection of unique elements. It does not allow duplicate values.
 # Sets are mutable, which means we can add or remove elements after creation. They are useful when we need to store unique items and perform operations like union and intersection.
+# Sets do not alllow duplicates 
+# set itself is a mutable data types
+# set do not allow mutable data types like list, dictionary, set etc. as elements of a set.
+# stes have no indexing/sllicing 
+
 
 
 # simple example to create a set using curly braces  

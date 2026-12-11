@@ -54,6 +54,8 @@ n = lambda x : x + 10
   
 print(n(10))  
 
+# multiple argument lamba functions 
+
 # x and y are arguments    
 n = lambda x, y: x * y    
   
@@ -61,3 +63,24 @@ n = lambda x, y: x * y
 print(n(2, 10)) 
 
 
+
+# we are creating a class to store employee details and using methods to display the information.
+# defining a class    
+class Employee:    
+    # constructor to initialize details    
+    def __init__(self, name, role, salary):    
+        self.name = name    
+        self.role = role    
+        self.salary = salary    
+  
+    # method to display details    
+    def show_details(self):    
+        print("Name:", self.name)    
+        print("Role:", self.role)    
+        print("Salary:", self.salary)    
+  
+# creating an object    
+emp1 = Employee("Rahul", "Software Developer", 60000)    
+  
+# calling the method    
+emp1.show_details()  
